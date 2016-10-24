@@ -9,7 +9,7 @@ AMP roadmap items are filed on the [issue tracker](https://github.com/appcelerat
 * Take a look at the [contributing guide](https://github.com/appcelerator/amp/project/CONTRIBUTING.md)
 * Join the [conversation](https://github.com/appcelerator/amp#join-the-conversation) with other users and contributors
 
-| Milestone        | Target date | Release captain | Goals |
-|------------------|-------------|-----------------|-------|
-| AMP 0.2.0     | 10/24/2016  | **[@subfuzion](https://github.com/subfuzion)** |
-| AMP 0.1.0     | 10/10/2016  | **[@subfuzion](https://github.com/subfuzion)** |
+| Milestone        | Target date | Release captain                                | Goals |
+|------------------|-------------|------------------------------------------------|-------|
+| AMP 0.2.0        | 10/24/2016  | **[@subfuzion](https://github.com/subfuzion)** |
+| AMP 0.1.0        | 10/10/2016  | **[@subfuzion](https://github.com/subfuzion)** |
