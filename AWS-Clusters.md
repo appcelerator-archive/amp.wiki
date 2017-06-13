@@ -34,3 +34,6 @@ ParameterKey=InstanceType,ParameterValue=$WORKERINSTANCE \
 ParameterKey=WorkerDiskSize,ParameterValue=$WORKERDISKSIZE \
 ParameterKey=WorkerDiskType,ParameterValue=$WORKERDISKTYPE
 ```
+
+
+[[/amp/docs/images/cluster-init.png]]
