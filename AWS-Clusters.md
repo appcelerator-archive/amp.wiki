@@ -35,5 +35,5 @@ ParameterKey=WorkerDiskSize,ParameterValue=$WORKERDISKSIZE \
 ParameterKey=WorkerDiskType,ParameterValue=$WORKERDISKTYPE
 ```
 
-
-[[/amp/docs/images/cluster-init.png]]
+![](https://github.com/appcelerator/amp/blob/master/docs/images/cluster-init.png)
+[[docs/images/cluster-init.png|cluster-init]]
