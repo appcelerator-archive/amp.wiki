@@ -1,3 +1,5 @@
+## Overview
+
 As an interim strategy pending the evolution and verification of our InfraKit-based provisioning and self-healing infrastructure, I plan to implement simple and straightforward support for deploying an AWS cluster using the [Docker for AWS](https://docs.docker.com/docker-for-aws/) CloudFormation template.
 
 I intend to implement this using the [AWS SDK for Go](https://github.com/aws/aws-sdk-go) and expose this as part of the AMP CLI `cluster create` command. The only requirement for using this functionality is that the user must provide credentials for their own AWS account. The user can optionally override the default configuration with command line options or an option file.
@@ -35,6 +37,9 @@ ParameterKey=WorkerDiskSize,ParameterValue=$WORKERDISKSIZE \
 ParameterKey=WorkerDiskType,ParameterValue=$WORKERDISKTYPE
 ```
 
-![](https://github.com/appcelerator/amp/blob/master/docs/images/cluster-init.png)
+## General Design
 
-[[/docs/images/cluster-init.png]]
+The CLI will use cluster plugins to initialize the target environment, which for this iteration will only
+be the local host and AWS. Plugins are actually containers that the CLI will run to do the work.
+
+[[/images/cluster-init.png]]
