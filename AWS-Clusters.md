@@ -26,7 +26,7 @@ $ aws cloudformation create-stack --stack-name $STACKNAME \
 --capabilities CAPABILITY_IAM \
 --parameters \
 ParameterKey=KeyName,ParameterValue=$KEYPAIR \
-ParameterKey=EnableCloudWatchLogs,ParameterValue=false \
+ParameterKey=EnableCloudWatchLogs,ParameterValue=no \
 ParameterKey=ManagerSize,ParameterValue=$MANAGERSIZE \
 ParameterKey=ManagerInstanceType,ParameterValue=$MANAGERINSTANCE \
 ParameterKey=ManagerDiskSize,ParameterValue=$MANAGERDISKSIZE \
