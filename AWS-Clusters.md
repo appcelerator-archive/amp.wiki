@@ -44,3 +44,7 @@ be the local host and AWS. Plugins are actually containers that the CLI will run
 support `init`, `update`, and `destroy` commands along with options appropriate for the target cloud environment.
 
 [[/images/cluster-init.png]]
+
+## Work in Progress
+
+See [this pull request](https://github.com/appcelerator/amp/pull/1378).
