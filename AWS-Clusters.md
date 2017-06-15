@@ -40,6 +40,7 @@ ParameterKey=WorkerDiskType,ParameterValue=$WORKERDISKTYPE
 ## General Design
 
 The CLI will use cluster plugins to initialize the target environment, which for this iteration will only
-be the local host and AWS. Plugins are actually containers that the CLI will run to do the work.
+be the local host and AWS. Plugins are actually containers that the CLI will run to do the work and should
+support `init`, `update`, and `destroy` commands along with options appropriate for the target cloud environment.
 
 [[/images/cluster-init.png]]
