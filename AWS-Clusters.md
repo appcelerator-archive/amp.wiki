@@ -10,7 +10,7 @@ The AMP CLI command will essentially mimic the following AWS CLI command for cre
 $ STACKNAME=demo-stack
 $ REGION=us-west-2
 $ TEMPLATEURL=https://editions-us-east-1.s3.amazonaws.com/aws/edge/Docker.tmpl
-$ KEYPAIR=tony-amp-dev
+$ KEYNAME=tony-amp-dev
 $ MANAGERSIZE=3
 $ MANAGERINSTANCE=t2.medium
 $ MANAGERDISKSIZE=20
@@ -25,7 +25,7 @@ $ aws cloudformation create-stack --stack-name $STACKNAME \
 --template-url $TEMPLATEURL \
 --capabilities CAPABILITY_IAM \
 --parameters \
-ParameterKey=KeyName,ParameterValue=$KEYPAIR \
+ParameterKey=KeyName,ParameterValue=$KEYNAME \
 ParameterKey=EnableCloudWatchLogs,ParameterValue=no \
 ParameterKey=ManagerSize,ParameterValue=$MANAGERSIZE \
 ParameterKey=ManagerInstanceType,ParameterValue=$MANAGERINSTANCE \
