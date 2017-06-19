@@ -47,4 +47,4 @@ support `init`, `update`, and `destroy` commands along with options appropriate 
 
 ## Work in Progress
 
-See [this pull request](https://github.com/appcelerator/amp/pull/1378).
+See related documentation [here](https://github.com/appcelerator/amp/tree/master/cluster/plugin/aws#aws-plugin).
