@@ -160,7 +160,9 @@ Sprint 12
 
 Releasing this sprint (targeting Monday).
 * Slight delay due to personnel issues
-* Introducing a simplified cluster provisioning plugin model while InfraKit continues to incubate
+* Introducing a simplified cluster provisioning plugin model while InfraKit continues to incubate. Details:
+  * https://github.com/appcelerator/amp/tree/master/cluster/plugin/aws
+  * https://github.com/appcelerator/amp/wiki/AWS-Clusters
 
 #### Video Links
 
