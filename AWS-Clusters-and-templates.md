@@ -1,6 +1,4 @@
-# Templates for AWS clusters
-
-Since mid june 2017, the AMP CLI will create a cluster by using the AWS cloudformation API and the URL of a cloudformation template.
+Since mid June 2017, the AMP CLI will create a cluster by using the AWS cloudformation API and the URL of a cloudformation template.
 Which template should be use to secure the cluster deployment and at the same time allow a smooth deployment of AMP on it?
 
 ## Criteria
