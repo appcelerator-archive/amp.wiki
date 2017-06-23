@@ -5,9 +5,14 @@ Identifying the services that should talk together will help building the list o
 
 | Network name | Usage | Main service | Other services |
 | ------------ | ----- | ------------ | -------------- |
-| public       | for services that should be able to be routed by the proxy | haproxy | kibana, grafana, prometheus, amplifier-gateway, portal |
-| logs | log gathering and processing chain | elasticsearch | kibana, ampbeat, amplifier |
-| queue | message processing | nats | agent, ampbeat, amplifier |
-| storage | kv store | etcd | amplifier |
-| core | api server | amplifier | amplifier-gateway |
-| monitoring | metrics gathering and processing | prometheus | grafana, alertmanager, node_exporter, nats_exporter, haproxy_exporter, elasticsearch, etcd, amplifier, amplifier-gateway, agent |
+| public       | for user services that should be virtualized by the proxy service | haproxy | |
+| core         | api server | amplifier | amplifier-gateway |
+| core-public  | api gateway public URL | amplifier-gateway | haproxy |
+| storage      | kv store | etcd | amplifier |
+| queue        | message processing | nats | agent, ampbeat, amplifier, node_exporter |
+| logs         | log gathering and processing chain | elasticsearch | kibana, ampbeat, amplifier |
+| logs-public  | log UI URL | kibana | haproxy |
+| monitoring   | metrics gathering and processing | prometheus | grafana, alertmanager, node_exporter, nats_exporter, haproxy_exporter |
+| monitoring-public | metrics public URL | grafana | prometheus, haproxy |
+| proxy        | haproxy internals | haproxy | haproxy_exporter |
+| portal_public | portal UI URL | portal | haproxy |
