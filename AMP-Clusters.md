@@ -26,7 +26,7 @@ The target Docker version for client development environment is `17.06` CE for L
 * [Docker Hub](https://hub.docker.com/_/docker/)
 * [17.06.0 Milestone](https://github.com/moby/moby/milestone/69)
 
-## Overview
+## AWS Cluster Overview
 
 As an interim strategy pending the evolution and verification of our InfraKit-based provisioning and self-healing infrastructure, I plan to implement simple and straightforward support for deploying an AWS cluster using the [Docker for AWS](https://docs.docker.com/docker-for-aws/) CloudFormation template.
 
