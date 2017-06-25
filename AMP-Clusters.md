@@ -26,6 +26,10 @@ The target Docker version for client development environment is `17.06` CE for L
 * [Docker Hub](https://hub.docker.com/_/docker/)
 * [17.06.0 Milestone](https://github.com/moby/moby/milestone/69)
 
+### Cluster Registry
+
+Whether we provide a private registry for this release is TBD. We provide one for the DinD cluster (not part of this release), but whether it will be part of this release depends in part on whether we are able to ensure secure access to it as part of our Teams security model.
+
 ## AWS Cluster Overview
 
 As an interim strategy pending the evolution and verification of our InfraKit-based provisioning and self-healing infrastructure, I plan to implement simple and straightforward support for deploying an AWS cluster using the [Docker for AWS](https://docs.docker.com/docker-for-aws/) CloudFormation template.
@@ -72,6 +76,8 @@ be the local host and AWS. Plugins are actually containers that the CLI will run
 support `init`, `update`, and `destroy` commands along with options appropriate for the target cloud environment.
 
 [[/images/cluster-init.png]]
+
+The CLI will use the `cluster create | update | rm` commands and pass provider-specific options to the cluster provider plugin. The CLI will provide a `--sync` option for blocking on completion of a cluster operation.
 
 ## AWS Plugin
 
