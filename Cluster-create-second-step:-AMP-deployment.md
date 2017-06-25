@@ -17,6 +17,7 @@ These steps can be done on a manager node of the new cluster, and apply whatever
 6. if there's scheduling labels, we should make sure that all of them already exist in the swarm. The list is amp.type.api|route|core|search|mq|kv|metrics|user.
 7. stack deployment
 8. smoke tests
+9. secret updates. This step is actually in a different phase, because it requires extra actions. On a existing cluster it can be done as a first step. On a cluster created by the CLI, it should be post installation secret updates with the help of the CLI. The end result is that new secrets (or config) are created, and related services are updated.
 
 ### How
 
