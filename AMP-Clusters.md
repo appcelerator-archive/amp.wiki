@@ -1,3 +1,18 @@
+## Goal
+
+For the `0.13` GA release, AMP will only officially support the following two deployment strategies:
+
+ * **LOCAL**: local swarm for development
+ * **BYOC**: AWS clusters configured for Docker swarm mode provisioned by AMP using an AWS CloudFormation template
+
+The latter option is basically BYOC ("bring your own cloud"), but only supported for Amazon in this release. The AMP user must supply credentials that authorize the user to create AWS resources. AMP will provision a cluster (called a stack by the AWS CloudFormation template) appropriately configured for Docker swarm mode and AMP.
+
+An AMP user will be able to configure the cluster based on a number of parameters, such as cluster size (the number of managers and workers).
+
+AMP will use container-based plugins that will implement the cluster management strategy. The plugins will support _initialize_, _update_, and _destroy_ cluster operations.
+
+The CLI `cluster create` command will take a `--provider` option for specifying either `local` (default) or `aws` for this release. The `cluster update` and `cluster rm` commands will require a specific cluster ID.
+
 ## Overview
 
 As an interim strategy pending the evolution and verification of our InfraKit-based provisioning and self-healing infrastructure, I plan to implement simple and straightforward support for deploying an AWS cluster using the [Docker for AWS](https://docs.docker.com/docker-for-aws/) CloudFormation template.
@@ -45,6 +60,25 @@ support `init`, `update`, and `destroy` commands along with options appropriate 
 
 [[/images/cluster-init.png]]
 
-## Work in Progress
+## AWS Plugin
 
-See related documentation [here](https://github.com/appcelerator/amp/tree/master/cluster/plugin/aws#aws-plugin).
+The AMP AWS plugin is `appcelerator/amp-aws`.
+
+### Commands
+* init
+* update
+* destroy
+
+### Options
+* KeyName
+* EnableCloudWatchLogs
+* ManagerSize
+* ManagerInstanceType
+* ManagerDiskSize
+* ManagerDiskType
+* ClusterSize
+* InstanceType
+* WorkerDiskSize
+* WorkerDiskType
+
+See detailed documentation [here](https://github.com/appcelerator/amp/tree/master/cluster/plugin/aws#aws-plugin).
