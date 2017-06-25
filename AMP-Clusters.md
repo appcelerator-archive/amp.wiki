@@ -75,7 +75,9 @@ support `init`, `update`, and `destroy` commands along with options appropriate 
 
 ## AWS Plugin
 
-The `appcelerator/amp-aws` plugin is on [Docker Hub](https://hub.docker.com/r/appcelerator/amp-aws/).
+The appcelerator/amp-aws plugin is on [Docker Hub](https://hub.docker.com/r/appcelerator/amp-aws/). More detailed documentation is available on [GitHub](https://github.com/appcelerator/amp/tree/master/cluster/plugin/aws#aws-plugin).
+
+The plugin supports the following:
 
 ### Commands
 * init
@@ -94,4 +96,3 @@ The `appcelerator/amp-aws` plugin is on [Docker Hub](https://hub.docker.com/r/ap
 * WorkerDiskSize
 * WorkerDiskType
 
-See detailed documentation [here](https://github.com/appcelerator/amp/tree/master/cluster/plugin/aws#aws-plugin).
