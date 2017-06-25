@@ -13,6 +13,19 @@ AMP will use container-based plugins that will implement the cluster management 
 
 The CLI `cluster create` command will take a `--provider` option for specifying either `local` (default) or `aws` for this release. The `cluster update` and `cluster rm` commands will require a specific cluster ID.
 
+##### Docker Version
+
+The following reflects the goal, but will be updated closer to the release date. `17.06 CE` is currently only available as an edge release. The current stable version is `17.03 CE`, but `17.06` is the next schedule stable version and is anticipated to be ready soon. It has features, such as config support, that we want to leverage`.
+
+The target Docker version for the cluster environment for this release is `17.06 CE`.
+
+The target Docker version for client development environment is `17.06` CE for Linux, Docker for Mac, and Docker for Windows.
+
+* [Docker for Mac edge releases](https://docs.docker.com/docker-for-mac/release-notes/#docker-community-edition-17060-rc5-ce-mac16-2017-06-21-edge)
+* [Docker for Windows edge releases](https://docs.docker.com/docker-for-windows/release-notes/#docker-community-edition-17060-win16-release-notes-2017-06-21-17060-rc5-ce-win16-edge)
+* [Docker Hub](https://hub.docker.com/_/docker/)
+* [17.06.0 Milestone](https://github.com/moby/moby/milestone/69)
+
 ## Overview
 
 As an interim strategy pending the evolution and verification of our InfraKit-based provisioning and self-healing infrastructure, I plan to implement simple and straightforward support for deploying an AWS cluster using the [Docker for AWS](https://docs.docker.com/docker-for-aws/) CloudFormation template.
