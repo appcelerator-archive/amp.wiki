@@ -75,7 +75,7 @@ support `init`, `update`, and `destroy` commands along with options appropriate 
 
 ## AWS Plugin
 
-The AMP AWS plugin is `appcelerator/amp-aws`.
+The `appcelerator/amp-aws` plugin is on [Docker Hub](https://hub.docker.com/r/appcelerator/amp-aws/).
 
 ### Commands
 * init
