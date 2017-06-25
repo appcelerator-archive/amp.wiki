@@ -28,7 +28,7 @@ The target Docker version for client development environment is `17.06` CE for L
 
 ### Cluster Registry
 
-Whether we provide a private registry for this release is TBD. We provide one for the DinD cluster (not part of this release), but whether it will be part of this release depends in part on whether we are able to ensure secure access to it as part of our Teams security model.
+Whether we provide a private registry for this release is TBD. We provide one for the DinD cluster (not part of this release), but whether it will be available for this release as part of the AWS cluster depends in part on whether we are able to ensure secure access to it as part of our Teams security model.
 
 ## AWS Cluster Overview
 
