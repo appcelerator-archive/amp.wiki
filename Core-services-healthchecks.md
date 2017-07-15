@@ -8,14 +8,14 @@ This page lists the checks that should be run to validate the deployment of the 
   3     |nats |  | * | api availability | curl -sf "nats:8222/subsz"
   4     |ampbeat | nats, elasticsearch | | docker service logs amp_ampbeat 2>&1 | grep -q "INFO ampbeat is running"
   5     |kibana | elastisearch, ampbeat |  | UI availability | curl -sf  "kibana:5601/app/kibana#/discover"
-  6     |prometheus | | |
-  7     |alertmanager | prometheus | |
-  8     |node_exporter | prometheus | |
-  9     |nats_exporter | nats, prometheus | |
-  10    |haproxy_exporter | haproxy, prometheus |
-  11    |grafana | | |
-  12    |proxy | | |
-  13    |amplifier | nats, elasticsearch, etcd |
+  6     |prometheus | | | status URL | curl -sf  "prometheus:9090/status"
+  7     |alertmanager | prometheus | | metrics URL | curl -sf  "alertmanager:9093/metrics"
+  8     |node_exporter | prometheus | | metrics URL | curl -sf  "node-exporter:9100/metrics"
+  9     |nats_exporter | nats, prometheus | | metrics URL | curl -sf  "nats-exporter:7777/metrics"
+  10    |haproxy_exporter | haproxy, prometheus | | metrics URL | curl -sf  "haproxy-exporter:9101/metrics"
+  11    |grafana | | | org info | curl -sf  "grafana:3000/api/org"
+  12    |proxy | | | stats | curl -sf  "http://stats:stats@proxy:1936/haproxy\?stats\;csv"
+  13    |amplifier | nats, elasticsearch, etcd | | metrics URL | curl -sf  "amplifier:50100/metrics"
   14    |gateway | amplifier |
   15    |agent | nats | |
   16    |portal | gateway | |
