@@ -15,7 +15,7 @@ This page lists the checks that should be run to validate the deployment of the 
   10    |haproxy_exporter | haproxy, prometheus | | metrics URL | curl -sf  "haproxy-exporter:9101/metrics"
   11    |grafana | | | org info | curl -sf  "grafana:3000/api/org"
   12    |proxy | | | stats | curl -sf  "http://stats:stats@proxy:1936/haproxy\?stats\;csv"
-  13    |amplifier | nats, elasticsearch, etcd | | metrics URL | curl -sf  "amplifier:50100/metrics"
-  14    |gateway | amplifier |
-  15    |agent | nats | |
-  16    |portal | gateway | |
+  13    |amplifier | nats, elasticsearch, etcd | | metrics URL | curl -sf  "amplifier:5100/metrics"
+  14    |gateway | amplifier | | docker service logs amp_gateway 2>&1 | grep -q "gateway successfuly initialized" (sic)
+  15    |agent | nats | | | ?
+  16    |portal | gateway | | home page | curl -sf  "http://portal/"
