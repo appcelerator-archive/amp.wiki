@@ -171,8 +171,12 @@ Releasing this sprint (targeting Monday).
  * https://axway.webex.com/axway-fr/ldr.php?RCID=c979397449a12cc52190b758ca59c409
 
 ## Sprint 13 - July 3, 2017
+
 * Releasing 0.12 on Wednesday (July 5)
   * Stable version for local deployment
+
+Sprint 14
+* focus on AWS cluster deployment
 
 ## Sprint 14 - July 17, 2017
 
@@ -184,5 +188,11 @@ Releasing this sprint (targeting Monday).
 * Significant progress on AWS cluster deployment
   * Releasing 0.13 on Wednesday (July 17)
   * Stable version of AWS deployment
+
+Sprint 15
+* wrap AWS cluster deployment
+* enhance docs, create videos
+* team outreach
+
 
 
