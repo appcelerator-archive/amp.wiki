@@ -170,3 +170,10 @@ Releasing this sprint (targeting Monday).
  * https://axway.jiveon.com/videos/4710
  * https://axway.webex.com/axway-fr/ldr.php?RCID=c979397449a12cc52190b758ca59c409
 
+## Sprint 14 - July 17, 2017
+
+* Fixes and usability updates
+* Significant progress on AWS cluster deployment
+  * Releasing 0.13 on Wednesday
+
+
