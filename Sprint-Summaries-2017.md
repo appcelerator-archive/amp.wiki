@@ -178,7 +178,8 @@ Releasing this sprint (targeting Monday).
 
 * Numerous fixes, usability, and stability updates
   * Security model refactoring
-  * Fixed issues related to resource access management 
+  * Fixed issues related to resource access management
+  * Bash and Zsh completion for the CLI
 * Significant progress on AWS cluster deployment
   * Releasing 0.13 on Wednesday (July 17)
   * Stable version of AWS deployment
