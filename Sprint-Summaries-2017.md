@@ -180,6 +180,7 @@ Releasing this sprint (targeting Monday).
   * Security model refactoring
   * Fixed issues related to resource access management
   * Bash and Zsh completion for the CLI
+* Updates to docs website: http://appcelerator.io/
 * Significant progress on AWS cluster deployment
   * Releasing 0.13 on Wednesday (July 17)
   * Stable version of AWS deployment
