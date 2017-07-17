@@ -159,7 +159,7 @@ Sprint 12
 ## Sprint 12 - June 19, 2017
 
 Releasing this sprint (targeting Monday).
-* Slight delay due to personnel issues
+* Delays due to team personnel travel/health issues
 * Introducing a simplified cluster provisioning plugin model while InfraKit continues to incubate. Details:
   * https://github.com/appcelerator/amp/tree/master/cluster/plugin/aws
   * https://github.com/appcelerator/amp/wiki/AWS-Clusters
@@ -170,10 +170,15 @@ Releasing this sprint (targeting Monday).
  * https://axway.jiveon.com/videos/4710
  * https://axway.webex.com/axway-fr/ldr.php?RCID=c979397449a12cc52190b758ca59c409
 
+## Sprint 13 - July 3, 2017
+* Releasing 0.12 on Wednesday (July 5)
+  * Stable version for local deployment
+
 ## Sprint 14 - July 17, 2017
 
 * Fixes and usability updates
 * Significant progress on AWS cluster deployment
-  * Releasing 0.13 on Wednesday
+  * Releasing 0.13 on Wednesday (July 17)
+  * Stable version of AWS deployment
 
 
