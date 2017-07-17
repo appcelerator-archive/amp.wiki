@@ -132,8 +132,8 @@ Notes
 
 ## Sprint 11 - June 5, 2017
 
-Releasing v0.12.0 today
- * Many fixes
+* Many fixes
+
 #### General
  * Added service ls, ps and inspect commands
  * Added super user and super organization
