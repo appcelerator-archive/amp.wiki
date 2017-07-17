@@ -177,6 +177,8 @@ Releasing this sprint (targeting Monday).
 ## Sprint 14 - July 17, 2017
 
 * Fixes and usability updates
+* Security model refactoring
+* Fixes number of issues related to resource access management 
 * Significant progress on AWS cluster deployment
   * Releasing 0.13 on Wednesday (July 17)
   * Stable version of AWS deployment
