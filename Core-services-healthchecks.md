@@ -15,8 +15,7 @@ The check should be tried until the timeout expires.
   7     |nats_exporter | nats | | metrics URL | curl -sf  "nats-exporter:7777/metrics" | metrics | 5
   8    |haproxy_exporter | haproxy | | metrics URL | curl -sf  "haproxy-exporter:9101/metrics" | metrics | 5
   9     |prometheus | node_exporter, nats_exporter, haproxy_exporter| | status URL | curl -sf  "prometheus:9090/status" | metrics | 10
-  20     |alertmanager | prometheus | | metrics URL | curl -sf  "alertmanager:9093/metrics" | metrics | 10
-
+  10     |alertmanager | prometheus | | metrics URL | curl -sf  "alertmanager:9093/metrics" | metrics | 10
   11    |grafana | | | org info | curl -sf  "grafana:3000/api/org" | metrics | 10
   12    |proxy | | | stats | curl -sf  "http://stats:stats@proxy:1936/haproxy\?stats\;csv" | route | 10
   13    |amplifier | nats, elasticsearch, etcd | | metrics URL | curl -sf  "amplifier:5100/metrics" | core | 10
