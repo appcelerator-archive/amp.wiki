@@ -189,5 +189,6 @@ Releasing this sprint (targeting Monday).
 * enhance docs, create videos
 * team outreach
 
+New AMP landing page / docs site:
 
-
+![amp-landing-page](https://user-images.githubusercontent.com/159738/28382623-a2ef782c-6c73-11e7-97a0-87b9f3e8538a.png)
