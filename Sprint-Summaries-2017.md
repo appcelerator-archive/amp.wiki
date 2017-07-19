@@ -8,11 +8,11 @@
     * streamlined makefile
     * improved tool images)
 
-Sprint 3
+#### Next sprint
 
 * Continue work on all of the above
 
-Notes
+#### Notes
 
 * Olivier Pignault, Director of Product Portfolio Management (reports to Vince Padua, Head of Innovation) will start working with us going forward
 * Francois' wife's going into surgery and will be out this week
@@ -28,11 +28,11 @@ Notes
 * CLI standardization improvements
 * Test engine enhancements
 
-Sprint 4
+#### Next sprint
 
 * Continued work on the 1st 4 items above
 
-Notes
+#### Notes
 
 * Personnel changes, offer being made
 
@@ -42,13 +42,13 @@ Notes
 * AMP authentication and basic authorization is in place, as well as email and SMS support for account verification, reset password, etc. Bertrand has prepared a demo. http://bit.ly/ampauth
 * The migration / refactoring for Docker 1.13 swarm mode and compose v3 files is still ongoing and is expected to be complete next sprint (Sprint 5).
 
-Sprint 5
+#### Next sprint
 
 * Nicolas will work with Joseph to extend our InfraKit-based cluster provisioning strategy across multiple cloud providers.
 * Bertrand will work with Neha on the permissions model for granular role-based access control over resources.
 * I will work with Francois on a number of other areas related to refactoring around Docker 1.13 . I will highlight this functionality at the next sprint demo.
 
-Notes
+#### Notes
 
 * I expect to have the full team here in Silicon Valley for the following sprint (Sprint 6) as we work to prepare AMP for 1.0 and production.
 * The version of AMP that we release next month (before DockerCon) will be a significant milestone and we will then begin the process of working with PSG to meet the organizations Strategic Security Bar.
@@ -119,10 +119,10 @@ Release 0.11.0 today
 
 https://github.com/appcelerator/amp/releases
 
-Sprint 11
+#### Next sprint
 * second to last sprint until mid-June 1.0 release
 
-Notes
+#### Notes
 * Ingo was able to run the [Arrow Reference Server](https://github.com/appcelerator/arrow-reference-server) on AMP and created a [Getting Started with Arrow](https://techweb.axway.com/confluence/display/AMP/Getting+Started+with+Arrow) wiki page:
 
 ![arrow-reference-server-on-amp](https://cloud.githubusercontent.com/assets/159738/26331969/c0a25cb0-3f08-11e7-8be3-129af0deb04b.png)
@@ -152,7 +152,7 @@ Notes
  * Dashboard as a resource sharable with authorization
  * Super user management / super org
 
-Sprint 12
+#### Next sprint
  * Last full sprint until general release
  
 
@@ -175,7 +175,7 @@ Releasing this sprint (targeting Monday).
 * Releasing 0.12 on Wednesday (July 5)
   * Stable version for local deployment
 
-Sprint 14
+#### Next sprint
 * focus on AWS cluster deployment
 
 ## Sprint 14 - July 17, 2017
@@ -189,7 +189,7 @@ Sprint 14
   * Releasing 0.13 on Wednesday (July 17)
   * Stable version of AWS deployment
 
-Sprint 15
+#### Next sprint
 * wrap AWS cluster deployment
 * enhance docs, create videos
 * team outreach
