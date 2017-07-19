@@ -119,8 +119,6 @@ Release 0.11.0 today
 
 https://github.com/appcelerator/amp/releases
 
-#### Next sprint
-* second to last sprint until mid-June 1.0 release
 
 #### Notes
 * Ingo was able to run the [Arrow Reference Server](https://github.com/appcelerator/arrow-reference-server) on AMP and created a [Getting Started with Arrow](https://techweb.axway.com/confluence/display/AMP/Getting+Started+with+Arrow) wiki page:
@@ -152,9 +150,6 @@ https://github.com/appcelerator/amp/releases
  * Dashboard as a resource sharable with authorization
  * Super user management / super org
 
-#### Next sprint
- * Last full sprint until general release
- 
 
 ## Sprint 12 - June 19, 2017
 
