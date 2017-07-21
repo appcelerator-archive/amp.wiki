@@ -1,4 +1,4 @@
-The goal of the workshop is to provide engineers and engineering/product management with an overview on container orchestration and AMP, then provide more technical details and hands-on sessions for developing and deploying solutions that leverage Docker and AMP. 
+The goal of the workshop is to provide engineers and engineering/product management with an overview on container orchestration and AMP, then provide more technical details and hands-on sessions for developing and deploying solutions that leverage Docker and AMP, as well as to establish relationships and gain valuable feedback from other engineering teams. 
 
 | Day | Time  | Topic                                                    | Presenter |
 |:---:|-------|----------------------------------------------------------|-----------|
