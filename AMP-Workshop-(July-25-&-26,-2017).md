@@ -9,7 +9,7 @@ The goal of the workshop is to provide engineers and engineering/product managem
 |  T  |       | Q&A / Discussion                                         | Team      |
 |  W  | 07:00 | Brief recap                                              | Tony      |
 |  W  | 07:15 | Development to deployment with AtSea Shop demo           | Bertrand  |
-|  W  | 07:45 | Monitoring / Logs                                        | Bertrand  |
+|  W  | 07:45 | Logs and Stats                                           | Bertrand  |
 |  W  | 08:15 | Alerts                                                   | Nicolas   |
 |  W  | 08:45 | Cluster management, certificates, labels, storage plugin | Nicolas   |
 |  W  | 09:15 | Secrets and Config support                               | Tony      |
