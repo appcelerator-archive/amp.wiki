@@ -205,5 +205,5 @@ New AMP landing page / docs site:
 #### Next sprint
 * Architectural / technical planning
 * Code clean up
-* Docs
+* Docs & videos
 * Team outreach
