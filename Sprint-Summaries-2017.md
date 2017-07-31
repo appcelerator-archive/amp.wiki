@@ -192,3 +192,18 @@ Releasing this sprint (targeting Monday).
 New AMP landing page / docs site:
 
 ![amp-landing-page](https://user-images.githubusercontent.com/159738/28382623-a2ef782c-6c73-11e7-97a0-87b9f3e8538a.png)
+
+## Sprint 15 - July 31, 2017
+
+* Presented AMP Workshop last week.
+  * https://axway.webex.com/axway/lsr.php?RCID=ce7a001195474ac4ba2131755c9a67d4
+* Preparing to release 0.14 on Wednesday
+  * secrets and configs support
+  * new local plugin
+  * updated AWS plugin
+
+#### Next sprint
+* Architectural / technical planning
+* Code clean up
+* Docs
+* Team outreach
