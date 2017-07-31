@@ -195,6 +195,8 @@ New AMP landing page / docs site:
 
 ## Sprint 15 - July 31, 2017
 
+* Released 0.13.1 last Tuesday
+  * https://github.com/appcelerator/amp/releases/tag/v0.13.1
 * Presented AMP Workshop last week.
   * https://axway.webex.com/axway/lsr.php?RCID=ce7a001195474ac4ba2131755c9a67d4
 * Preparing to release 0.14 on Wednesday
