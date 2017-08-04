@@ -117,6 +117,10 @@ docker service update --config-rm prometheus_alerts_rules --config-add source=pr
 
 Check that the service is stabilizing with the new configuration.
 
+## Update the domain name
+
+You should create or update the domain name that you use to create the certificate. Use a service such as route53, dnsimple or similar to create a CNAME pointing to the DNS name from the output of the cluster creation. If you don't have access to it anymore, you can find it in the output of the cloudformation stack on the AWS console.
+
 ## Cleanup
 
 You can remove the old secrets and config now that the cluster is configured and running.
