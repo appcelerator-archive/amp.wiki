@@ -1,0 +1,127 @@
+## Prerequisites
+
+the AMP CLI can be used to create a new AMP cluster on AWS. The prerequisite is to have access to an AWS account with enough IAM rights to deploy a stack (with IAM policies creation), and to have the credentials defined in the default profile of $HOME/.aws/credentials
+
+## Cluster creation
+
+Make sure to define the variables with the proper region (i.e. us-west-2), stack name (i.e. amp-YOURNAME) and keypair name. This keypair should already exist on AWS (you can list them in the AWS EC2 page for the chosen region).
+
+```
+amp cluster create --provider aws --aws-region $REGION --aws-stackname $STACK_NAME --aws-parameter KeyName=$KEYNAME --aws-sync
+```
+
+## Customization
+
+The cluster has been created with the default configuration. You'll need to update it for your convenience.
+
+For 0.14, the customization should be done on one manager node of the cluster, so you should be able to ssh to it with the key you specified at cluster creation, with user `ubuntu`.
+
+### Certificate
+
+You should generate a certificate valid for the domain that will be served by the cluster. Ideally it can be a wildcard certificate, but it should at least include the virtual hosts amplifier, dashboard, kibana and alerts.
+
+The default certificate is stored in the secret `certificate_amp`. Create a new secret with your new certificate:
+
+```
+cat certificate.pem | docker secret create certificate_amp_custom -
+```
+
+Update the services that use it:
+
+```
+docker service update --secret-rm certificate_amp --secret-add source=certificate_amp_custom,target=/run/secrets/cert0.pem amp_amplifier
+docker service update --secret-rm certificate_amp --secret-add source=certificate_amp_custom,target=/run/secrets/cert0.pem amp_proxy
+```
+
+Check that the service is stabilizing with the new configuration
+
+```
+docker service ps amp_amplifier
+docker service ps amp_proxy
+```
+
+### Amplifier configuration
+
+The secret `amplifier_yml` contains the configuration for the user registration.
+To enable it, you should get a Sendgrid key (you can have a 30 days trial key [here](https://app.sendgrid.com/signup?id=71713987-9f01-4dea-b3d4-8d0bcd9d53ed)).
+
+```
+cat > amplifier.yml << EOF
+EmailKey: SENDGRID_KEY
+SUPassword: SUPER_USER_PASSWORD
+JWTSecretKey: JWT_RANDOM_STRING
+EOF
+cat amplifier.yml | docker secret create amplifier_yml_custom -
+```
+
+Update the service:
+
+```
+docker service update --secret-rm amplifier_yml --secret-add source=amplifier_yml_custom,target=/run/secrets/amplifier.yml amp_amplifier
+```
+
+Check that the service is stabilizing with the new configuration.
+
+## Alerting configuration
+
+You can configure where notifications will be sent. The default (no notification configured) is in the secret `alertmanager_yml`.
+
+Create a new file with your configuration:
+```
+cat > alertmanager.yml << EOF
+---
+global:
+  slack_api_url: "https://hooks.slack.com/services/YOUR_WEB_HOOK"
+templates:
+- '/etc/alertmanager/template/*.tmpl'
+route:
+  receiver: 'slack-receiver'
+  repeat_interval: 5m
+  routes:
+  - receiver: 'slack-receiver'
+receivers:
+- name: "slack-receiver"
+  slack_configs:
+  - channel: "@CHANNEL_NAME"
+    username: "Alertmanager"
+    title: '*DOMAIN_NAME* {{ range .Alerts }}{{ .Annotations.summary }} {{ end }}'
+    text: '{{ range .Alerts }}{{ .Annotations.description }} {{ end }}'
+    send_resolved: true
+EOF
+cat alertmanager.yml | docker secret create alertmanager_yml_custom -
+```
+
+Update the service:
+
+```
+docker service update --secret-rm alertmanager_yml --secret-add source=alertmanager_yml_custom,target=/run/secrets/alertmanager.yml amp_alertmanager
+```
+
+Check that the service is stabilizing with the new configuration.
+
+Now you can also configure the alerts definitions. By default, the Docker config `prometheus_alerts_rules` contains empty rules.
+
+Create a new file with the configuration. You can find an example in the amp repo in `examples/monitoring/prometheus_alerts.rules`.
+
+```
+cat prometheus_alerts.rules | docker config create prometheus_alerts_rules_custom -
+```
+
+Update the service
+
+```
+docker service update --config-rm prometheus_alerts_rules --config-add source=prometheus_alerts_rules_custom,target=/etc/prometheus/alerts.rules amp_prometheus
+```
+
+Check that the service is stabilizing with the new configuration.
+
+## Cleanup
+
+You can remove the old secrets and config now that the cluster is configured and running.
+
+```
+docker secret rm amplifier_yml
+docker secret rm alertmanager_yml
+docker secret rm certificate_amp
+docker config rm prometheus_alerts_rules
+```
