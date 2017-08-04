@@ -10,6 +10,8 @@ Make sure to define the variables with the proper region (i.e. us-west-2), stack
 amp cluster create --provider aws --aws-region $REGION --aws-stackname $STACK_NAME --aws-parameter KeyName=$KEYNAME --aws-sync
 ```
 
+The CLI will give back control once the cluster is fully deployed, which should take 10 min. It will display a few information, including the ELB dns name for the manager nodes (which can be used to configure a CNAME with the domain served by this cluster).
+
 ## Customization
 
 The cluster has been created with the default configuration. You'll need to update it for your convenience.
