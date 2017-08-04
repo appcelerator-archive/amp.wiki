@@ -20,7 +20,7 @@ For 0.14, the customization should be done on one manager node of the cluster, s
 
 You should generate a certificate valid for the domain that will be served by the cluster. Ideally it can be a wildcard certificate, but it should at least include the virtual hosts amplifier, dashboard, kibana and alerts.
 
-The default certificate is stored in the secret `certificate_amp`. Create a new secret with your new certificate:
+The default certificate is stored in the secret `certificate_amp`. It should include the private key, the certificate and the full certificate chain (in this order). Create a new secret with your new certificate:
 
 ```
 cat certificate.pem | docker secret create certificate_amp_custom -
