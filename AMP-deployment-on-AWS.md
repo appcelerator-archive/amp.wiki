@@ -10,7 +10,7 @@ Make sure to define the variables with the proper region (i.e. us-west-2), stack
 amp cluster create --provider aws --aws-region $REGION --aws-stackname $STACK_NAME --aws-parameter KeyName=$KEY_NAME --aws-sync
 ```
 
-The CLI will give back control once the cluster is fully deployed, which should take 10 min. It will display a few information, including the ELB dns name for the manager nodes (which can be used to configure a CNAME with the domain served by this cluster).
+The CLI will give back control once the cluster is fully deployed, which should take 10 min. It will display some information, including the ELB dns name for the manager nodes (which can be used to configure a CNAME with the domain served by this cluster).
 
 ## Customization
 
@@ -120,6 +120,24 @@ Check that the service is stabilizing with the new configuration.
 ## Update the domain name
 
 You should create or update the domain name that you use to create the certificate. Use a service such as route53, dnsimple or similar to create a CNAME pointing to the DNS name from the output of the cluster creation. If you don't have access to it anymore, you can find it in the output of the cloudformation stack on the AWS console.
+
+Wait for the DNS to be updated.
+
+## Login and validate the configuration
+
+Use the CLI from your workstation (not from the cluster anymore) and check that the connection is done and that the certificate is valid:
+
+```
+amp -s DOMAIN_NAME user ls
+```
+
+Then signup a new user
+
+```
+amp -s DOMAIN_NAME user signup --name LOGIN --email EMAIL
+```
+
+You should receive an email with a command line for the validation of the account.
 
 ## Cleanup
 
