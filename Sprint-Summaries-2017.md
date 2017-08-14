@@ -214,6 +214,7 @@ New AMP landing page / docs site:
 * Released 0.14.1 today
   * https://github.com/appcelerator/amp/releases/tag/v0.14.1
   * bug fixes and enhancements on cluster deployment
+* Nikolai has officially joined our team -- already made a contribution and will demo today
 
 #### Ongoing/next sprint
 * Maintenance / fixes
