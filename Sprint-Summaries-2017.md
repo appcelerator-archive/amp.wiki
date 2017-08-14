@@ -208,3 +208,13 @@ New AMP landing page / docs site:
 * Architectural / technical planning
 * Housekeeping: docs / refactoring / code clean up / vendor updates
 * Team outreach
+
+## Sprint 16 - Aug 14, 2017
+
+* Released 0.14.1 today
+
+
+#### Ongoing/next sprint
+* Architectural / technical planning
+* Housekeeping: docs / refactoring / code clean up / vendor updates
+* Team outreach
