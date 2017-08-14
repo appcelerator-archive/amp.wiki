@@ -216,6 +216,7 @@ New AMP landing page / docs site:
   * bug fixes and enhancements on cluster deployment
 
 #### Ongoing/next sprint
-* Architectural / technical planning
+* Maintenance / fixes
 * Housekeeping: docs / refactoring / code clean up / vendor updates
 * Team outreach
+* Roadmap planning and technical R&D
