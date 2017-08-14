@@ -212,7 +212,8 @@ New AMP landing page / docs site:
 ## Sprint 16 - Aug 14, 2017
 
 * Released 0.14.1 today
-
+  * https://github.com/appcelerator/amp/releases/tag/v0.14.1
+  * bug fixes and enhancements on cluster deployment
 
 #### Ongoing/next sprint
 * Architectural / technical planning
