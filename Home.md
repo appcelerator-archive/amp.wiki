@@ -13,6 +13,6 @@ AMP roadmap items are filed on the [issue tracker](https://github.com/appcelerat
 |------------------|-------------|------------------------------------------------|-------|
 | AMP 0.2.0        | 10/24/2016  | **[@subfuzion](https://github.com/subfuzion)** |
 | AMP 0.1.0        | 10/10/2016  | **[@subfuzion](https://github.com/subfuzion)** |
-| AMP 0.13         | 07/25/2017  | **[@ndegory](https://github.com/ndegory)** | 
-| AMP 0.14         | 08/04/2017  | **[@ndegory](https://github.com/ndegory)** |
-| AMP 0.15         | 08/25/2017  | **[@ndegory](https://github.com/ndegory)** |
+| AMP 0.13         | 07/25/2017  | **[@ndegory](https://github.com/ndegory)** | Security model, AWS deployment |
+| AMP 0.14         | 08/04/2017  | **[@ndegory](https://github.com/ndegory)** | Secrets and configs |
+| AMP 0.15         | 08/25/2017  | **[@ndegory](https://github.com/ndegory)** | Service monitoring discovery |
