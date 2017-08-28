@@ -221,3 +221,16 @@ New AMP landing page / docs site:
 * Housekeeping: docs / refactoring / code clean up / vendor updates
 * Team outreach
 * Roadmap planning and technical R&D
+
+## Sprint 17 - Aug 28, 2017
+
+* Released 0.15.0 today
+  * https://github.com/appcelerator/amp/releases/tag/v0.15.0
+  * Dynamic metrics discovery
+  * Fixes: user management, mail notifications, status command (local), deletion command (AWS)
+
+#### Ongoing/next sprint
+* Maintenance / fixes
+* Housekeeping: docs / refactoring / code clean up / vendor updates
+* Team outreach
+* Roadmap planning and technical R&D
