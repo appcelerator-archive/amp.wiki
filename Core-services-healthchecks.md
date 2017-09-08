@@ -3,6 +3,8 @@ This page lists the checks that should be run to validate the deployment of the 
 `logs` checks can be run from a manager node.
 The command should be run after a stabilization delay.
 
+This is implemented in the `*.test.yml` of the [cluster/agent/stacks](https://github.com/appcelerator/amp/tree/master/cluster/agent/stacks) stack files (part of the agent image).
+
 | order | service | depends on | context | test | command | where (node label) | delay (sec) | timeout (sec) |
 | ----- | ------- | ---------- | ------- | ---- | ------- | ------------------ | ----------- | ------------- |
   1     |elasticsearch |  | single mode | cluster health should be yellow | curl -sf elasticsearch:9200/_cluster/health?wait_for_status=yellow&timeout=15s | core | 10 | 30
