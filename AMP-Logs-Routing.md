@@ -12,3 +12,5 @@ This brings a buffer between beat and ES, as well as a capacity to filter the ev
 One consequence of adding LS between ampbeat and ES, is that ampbeat will only be able to send the data to LS, not the metadata (mappings). Ampbeat used to send both to ES. The standard way to do it is to store the mappings in the Logstash image, and tell Logstash to create the mappings on ES. That's a minor inconvenience since the mappings are built in the cmd/ampbeat tree.
 
 This already answers to the external stash use case for the next release, but it opens also a convenient way to manage logs on a multi swarm deployment. A Logstash dedicated to a Swarm can make its data available to a higher level Logstash, via a Redis datastore. This would be the first Logstash output and the second Logstash input. And at the same time routing the logs in duplication to a local Elasticsearch if needed. Redis has an official Prometheus metrics exporter, which will be a nice way to monitor the status of the logs in a single Swarm. For now Logstash produces metrics, but they're not on the Prometheus format.
+
+Prototyped in PR #1526
