@@ -1,6 +1,8 @@
 Since mid June 2017, the AMP CLI will create a cluster by using the AWS cloudformation API and the URL of a cloudformation template.
 Which template should be use to secure the cluster deployment and at the same time allow a smooth deployment of AMP on it?
 
+Sept 2017 Update: the default templated used by the AMP AWS plugin (and the only supported one) is [in the repo](https://github.com/appcelerator/amp/blob/master/examples/clusters/aws-swarm-asg.yml) and [published on S3](https://s3.amazonaws.com/io-amp-binaries/templates/v0.15.0/aws-swarm-asg.yml) at each release.
+
 ## Criteria
 
 The choice of the cloudformation template used by the AMP CLI cluster create command for the AWS provider should be based on:
