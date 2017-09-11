@@ -235,7 +235,7 @@ New AMP landing page / docs site:
 * Team outreach
 * Roadmap planning and technical R&D
 
-## Sprint 18 September 11, 2017
+## Sprint 18 - September 11, 2017
 
 * Starting to work with Wei to define the best strategy to be able to deliver ArrowCloud on top of AMP
   * Compare architectures and define a plan/roadmap to support this target architecture
