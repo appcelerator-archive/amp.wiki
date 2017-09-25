@@ -245,5 +245,16 @@ New AMP landing page / docs site:
 * Joseph will join part-time by end of September
 
 #### Ongoing/next sprint
-* Work with Wei and her team 
+* Work with Wei and her team
 * Nicolas will be on vacation
+
+## Sprint 19 - September 25, 2017
+
+* Most of the architecture work has been completed and published [here](https://techweb.axway.com/confluence/display/AMP).
+* Integration of AMP/ArrowCLoud with AxwayID is still in progress. Required help from the architecture team. 
+* Nikolai is giving a hand on the migration of ArrowVPC this week.
+* Nicolas is on vacation for the next 2 weeks.
+* Joseph is now working part-time and start working on Azure deployments. 
+
+#### Ongoing/next sprint
+* Working with the architecture team on Axway ID integration.
