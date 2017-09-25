@@ -251,7 +251,7 @@ New AMP landing page / docs site:
 ## Sprint 19 - September 25, 2017
 
 * Most of the architecture work has been completed and published [here](https://techweb.axway.com/confluence/display/AMP).
-* Integration of AMP/ArrowCLoud with AxwayID is still in progress. Required help from the architecture team. 
+* Study about Integration of AMP/ArrowCloud with AxwayID is still in progress. Required help from the architecture team. 
 * Nikolai is giving a hand on the migration of ArrowVPC this week.
 * Nicolas is on vacation for the next 2 weeks.
 * Joseph is now working part-time and start working on Azure deployments. 
