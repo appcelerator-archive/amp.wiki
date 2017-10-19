@@ -1,3 +1,14 @@
+## Sprint 21 - October 19, 2017
+
+* A significant amount of the Technical Debt has been cleared.
+* Updated AMP to use the latest Docker LTE 17.09.
+* Using `dep` as vendor manager.
+* Study about Proxying has been completed (HAProxy/Nginx/Traefik). Results are available here: https://techweb.axway.com/confluence/display/AMP/Proxy+alternatives
+* Study about Integration of AMP/ArrowCloud with AxwayID is still in progress. Proposed architecture is available here: https://techweb.axway.com/confluence/pages/viewpage.action?pageId=130975570
+
+#### Ongoing/next sprint
+* Prototyping a deployment of APIRS using stacks on top of AMP.
+
 ## Sprint 19 - September 25, 2017
 
 * Most of the architecture work has been completed and published [here](https://techweb.axway.com/confluence/display/AMP).
