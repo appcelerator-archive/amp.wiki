@@ -1,3 +1,16 @@
+## Sprint 22
+
+* Switched to Prometheus for user services metrics acquisition. (https://github.com/appcelerator/amp/pull/1730, https://github.com/appcelerator/amp/pull/1729). A new Grafana dashboard has been added accordingly:
+![](https://user-images.githubusercontent.com/11839374/31797447-1eacfa72-b4e3-11e7-9fd0-124a02378a55.png)
+* Started a prototype deployment of APIRS on AMP using stack files.
+ (https://techweb.axway.com/confluence/display/AMP/APIRS+on+AMP)
+* Stack deployment API now support environment variable. (https://github.com/appcelerator/amp/pull/1737)
+* Fixed issue on user signup when Email key was unavailable. (https://github.com/appcelerator/amp/pull/1736)
+
+#### Ongoing/next sprint
+* AMP metrics API needs to be refactored to use Prometheus API instead of Elasticsearch's. (https://github.com/appcelerator/amp/issues/1738)
+
+
 ## Sprint 20 & 21 - October 19, 2017
 
 * A significant amount of the Technical Debt has been cleared.
