@@ -1,14 +1,19 @@
 ## Sprint 22
 
-* Switched to Prometheus for user services metrics acquisition. (https://github.com/appcelerator/amp/pull/1730, https://github.com/appcelerator/amp/pull/1729). A new Grafana dashboard has been added accordingly:
+* Switched to Prometheus for user services metrics acquisition. [#1730](https://github.com/appcelerator/amp/pull/1730), [#1729](https://github.com/appcelerator/amp/pull/1729). A new default Grafana dashboard has been added accordingly:
 ![](https://user-images.githubusercontent.com/11839374/31797447-1eacfa72-b4e3-11e7-9fd0-124a02378a55.png)
-* Started a prototype deployment of APIRS on AMP using stack files.
- (https://techweb.axway.com/confluence/display/AMP/APIRS+on+AMP)
-* Stack deployment API now support environment variable. (https://github.com/appcelerator/amp/pull/1737)
-* Fixed issue on user signup when Email key was unavailable. (https://github.com/appcelerator/amp/pull/1736)
+* Cluster wide NFSv4 endpoint [#1739](https://github.com/appcelerator/amp/pull/1739)
+* Started a prototype deployment of APIRS on AMP using stack files
+ [confluence/APIRS+on+AMP](https://techweb.axway.com/confluence/display/AMP/APIRS+on+AMP)
+* Fixes and enhancements:
+  * Stack deployment API now support environment variables [#1737](https://github.com/appcelerator/amp/pull/1737)
+  * user signup robustness [#1736](https://github.com/appcelerator/amp/pull/1736)
+  * cloud cluster creation with CLI now displays the progress [#1732](https://github.com/appcelerator/amp/pull/1732)
 
 #### Ongoing/next sprint
-* AMP metrics API needs to be refactored to use Prometheus API instead of Elasticsearch's. (https://github.com/appcelerator/amp/issues/1738)
+* prototype deployment of APIRS on AMP [JIRA/AMP-4](https://techweb.axway.com/jira/browse/AMP-4)
+* AMP metrics API refactoring to use Prometheus API instead of Elasticsearch's. [JIRA/AMP-21](https://techweb.axway.com/jira/browse/AMP-21)
+* Node management with InfraKit [JIRA/AMP-24](https://techweb.axway.com/jira/browse/AMP-24)
 
 
 ## Sprint 20 & 21 - October 19, 2017
