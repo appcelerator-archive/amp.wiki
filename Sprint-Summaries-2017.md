@@ -1,6 +1,7 @@
 ## Sprint 23
 
 * Released [v0.16.0](https://github.com/appcelerator/amp/releases/tag/v0.16.0)
+* Prototype deployment of APIRS on AMP is almost complete: deployment configuration needs further review by APIRS team
 * Updated to Docker 17.09 stable release 
 * Improved security with network isolation
 * Improved stack deployment (registry authentication, environment variables)
@@ -16,7 +17,6 @@
 
 #### Ongoing/next sprint
 
-* Prototype deployment of APIRS on AMP is almost complete: deployment configuration needs further review by APIRS team
 * Security: 
   * Run `Twistlock` checks on AMP images
   * Run `Fortify` & `ThreadFix`
