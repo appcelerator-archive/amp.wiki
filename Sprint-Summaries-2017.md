@@ -1,3 +1,28 @@
+## Sprint 23
+
+* Released [v0.16.0](https://github.com/appcelerator/amp/releases/tag/v0.16.0)
+* Update to Docker 17.09 stable release 
+* Improved security with network isolation
+* Improved stack deployment (registry authentication, environment variables)
+* Improved CLI to reflect more accurate statuses for tasks, services and stacks
+* AMP metrics API refactoring to use Prometheus API instead of Elasticsearch's
+* Added option to provision NFS on AWS cluster deployment
+* Updated various versions: 
+** Golang 1.9
+** Prometheus 2.0.0
+** Grafana 4.6.1
+** nats 0.6.0
+* Significantly reduced technical debt
+
+#### Ongoing/next sprint
+
+* Prototype deployment of APIRS on AMP is almost complete: deployment configuration needs further review by APIRS team
+* Security: 
+** Run `Twistlock` checks on AMP images
+** Run `Fortify` & `ThreadFix`
+* Provide cloud deployment storage solution (i.e. S3 on AWS)
+ 
+
 ## Sprint 22
 
 * Switched to Prometheus for user services metrics acquisition. [#1730](https://github.com/appcelerator/amp/pull/1730), [#1729](https://github.com/appcelerator/amp/pull/1729). A new default Grafana dashboard has been added accordingly:
@@ -11,8 +36,8 @@
   * cloud cluster creation with CLI now displays the progress [#1732](https://github.com/appcelerator/amp/pull/1732)
 
 #### Ongoing/next sprint
-* prototype deployment of APIRS on AMP [JIRA/AMP-4](https://techweb.axway.com/jira/browse/AMP-4)
-* AMP metrics API refactoring to use Prometheus API instead of Elasticsearch's. [JIRA/AMP-21](https://techweb.axway.com/jira/browse/AMP-21)
+* Prototype deployment of APIRS on AMP [JIRA/AMP-4](https://techweb.axway.com/jira/browse/AMP-4)
+* AMP metrics API refactoring to use Prometheus API instead of Elasticsearch's [JIRA/AMP-21](https://techweb.axway.com/jira/browse/AMP-21)
 * Node management with InfraKit [JIRA/AMP-24](https://techweb.axway.com/jira/browse/AMP-24)
 
 
