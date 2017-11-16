@@ -1,25 +1,25 @@
 ## Sprint 23
 
 * Released [v0.16.0](https://github.com/appcelerator/amp/releases/tag/v0.16.0)
-* Update to Docker 17.09 stable release 
+* Updated to Docker 17.09 stable release 
 * Improved security with network isolation
 * Improved stack deployment (registry authentication, environment variables)
 * Improved CLI to reflect more accurate statuses for tasks, services and stacks
-* AMP metrics API refactoring to use Prometheus API instead of Elasticsearch's
+* Refactored AMP metrics API to use Prometheus API instead of Elasticsearch's
 * Added option to provision NFS on AWS cluster deployment
 * Updated various versions: 
-** Golang 1.9
-** Prometheus 2.0.0
-** Grafana 4.6.1
-** nats 0.6.0
+  * Golang 1.9
+  * Prometheus 2.0.0
+  * Grafana 4.6.1
+  * nats 0.6.0
 * Significantly reduced technical debt
 
 #### Ongoing/next sprint
 
 * Prototype deployment of APIRS on AMP is almost complete: deployment configuration needs further review by APIRS team
 * Security: 
-** Run `Twistlock` checks on AMP images
-** Run `Fortify` & `ThreadFix`
+  * Run `Twistlock` checks on AMP images
+  * Run `Fortify` & `ThreadFix`
 * Provide cloud deployment storage solution (i.e. S3 on AWS)
  
 
