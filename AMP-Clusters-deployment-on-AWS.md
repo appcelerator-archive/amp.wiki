@@ -141,6 +141,17 @@ amp -s DOMAIN_NAME user signup --name LOGIN --email EMAIL
 
 You should receive an email with a command line for the validation of the account.
 
+Note. If it is test cluster you can skip certificate creation step and use -k (--insecure) amp CLI argument.
+
+Also you can grab public endpoint (ELB) DNS name from Cloudformation -> Stacks - Outputs -> DNSTarget key.
+
+```
+nderzhakmba-2:doc-test nikolaiderzhak$ DOMAIN_NAME=nderzhak-ManagerE-1FQNBP6KF3O24-818587690.us-west-2.elb.amazonaws.com; ./amp -s $DOMAIN_NAME -k user ls
+[nderzhak-ManagerE-1FQNBP6KF3O24-818587690.us-west-2.elb.amazonaws.com:50101]
+USERNAME   EMAIL   CREATED ON
+su                 29 Nov 17 14:41
+```
+
 ## Cleanup
 
 You can remove the old secrets and config now that the cluster is configured and running.
