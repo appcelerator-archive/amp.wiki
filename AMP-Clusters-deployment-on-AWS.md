@@ -2,6 +2,8 @@
 
 the AMP CLI can be used to create a new AMP cluster on AWS. The prerequisite is to have access to an AWS account with enough IAM rights to deploy a stack (with IAM policies creation), and to have the credentials defined in the default profile of `$HOME/.aws/credentials`. If you don't, download the [AWS cli](http://docs.aws.amazon.com/cli/latest/userguide/installing.html), and run `aws configure`. You can check with `aws configure list`.
 
+You can download CLI here: https://github.com/appcelerator/amp/releases
+
 ## Cluster creation
 
 Make sure to define the variables with the proper region (i.e. us-west-2), stack name (i.e. amp-YOURNAME) and keypair name. This keypair should already exist on AWS (you can list them in the AWS EC2 page for the chosen region).
