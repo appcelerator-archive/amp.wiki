@@ -162,3 +162,11 @@ docker secret rm alertmanager_yml
 docker secret rm certificate_amp
 docker config rm prometheus_alerts_rules
 ```
+
+## Teardown 
+
+Below is example of command to sunset some cluster.
+
+```
+REGION=us-west-2; STACK_NAME=nderzhak-test016; ./amp cluster rm --provider aws --aws-stackname $STACK_NAME --aws-region $REGION
+```
