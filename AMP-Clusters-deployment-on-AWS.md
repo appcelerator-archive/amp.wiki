@@ -9,7 +9,7 @@ You can download CLI here: https://github.com/appcelerator/amp/releases
 Make sure to define the variables with the proper region (i.e. us-west-2), stack name (i.e. amp-YOURNAME) and keypair name. This keypair should already exist on AWS (you can list them in the AWS EC2 page for the chosen region).
 
 ```
-amp cluster create --provider aws --aws-region $REGION --aws-stackname $STACK_NAME --aws-parameter KeyName=$KEY_NAME --aws-sync
+amp cluster create --provider aws --aws-region $REGION --aws-stackname $STACK_NAME --aws-parameter KeyName=$KEY_NAME
 ```
 
 The CLI will give back control once the cluster is fully deployed, which should take 10 min. It will display some information, including the ELB dns name for the manager nodes (which can be used to configure a CNAME with the domain served by this cluster).
