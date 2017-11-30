@@ -16,3 +16,5 @@ AMP roadmap items are filed on the [issue tracker](https://github.com/appcelerat
 | AMP 0.13         | 07/25/2017  | **[@ndegory](https://github.com/ndegory)** | Security model, AWS deployment |
 | AMP 0.14         | 08/04/2017  | **[@ndegory](https://github.com/ndegory)** | Secrets and configs |
 | AMP 0.15         | 08/25/2017  | **[@ndegory](https://github.com/ndegory)** | Service monitoring discovery |
+| AMP 0.16         | 11/15/2017  | **[@ndegory](https://github.com/ndegory)** | Docker 17.09, network isolation |
+| AMP 0.17         | 11/29/2017  | **[@ndegory](https://github.com/ndegory)** | Object storage, cluster creation enhancements |
