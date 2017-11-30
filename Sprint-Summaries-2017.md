@@ -17,12 +17,14 @@
   * Force cleanup of docker volumes at cluster destruction
   * Automatic creation of the index pattern for Kibana
   * Race condition between system prune and cluster creation
-* First TwistLock scan of the AMP images
 
 #### Ongoing/next sprint
 
 * Security:
-  *  Fortify/ThreadFix in progress (https://techweb.axway.com/jira/browse/AMP-55)
+  * Based on first TwistLock scan of the AMP images, upgrade to Alpine 3.7
+  * Docker TLS
+  * SSH access restrictions on AWS
+* Cluster deployment User Experience and Documentation
 
 ## Sprint 23 - November 16, 2017
 
