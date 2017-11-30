@@ -1,24 +1,40 @@
 ## Prerequisites
 
-the AMP CLI can be used to create a new AMP cluster on AWS. The prerequisite is to have access to an AWS account with enough IAM rights to deploy a stack (with IAM policies creation), and to have the credentials defined in the default profile of `$HOME/.aws/credentials`. If you don't, download the [AWS cli](http://docs.aws.amazon.com/cli/latest/userguide/installing.html), and run `aws configure`. You can check with `aws configure list`.
+the AMP CLI can be used to create a new AMP cluster on AWS. The prerequisite is to have access to an AWS account with enough IAM rights to deploy a stack (with IAM policies creation), and to have [AWS credentials available](http://docs.aws.amazon.com/cli/latest/userguide/cli-config-files.html).
 
-You can download CLI here: https://github.com/appcelerator/amp/releases
+You can download the latest CLI here: https://github.com/appcelerator/amp/releases
 
 ## Cluster creation
 
+### Region choice
+
+AMP Cluster deployment on AWS is available on the following regions:
+
+- us-east-1
+- us-east-2
+- us-west-2
+- eu-west-1
+- eu-central-1
+- ap-southeast-2
+
+### AMP cluster creation
+
 Make sure to define the variables with the proper region (i.e. us-west-2), stack name (i.e. amp-YOURNAME) and keypair name. This keypair should already exist on AWS (you can list them in the AWS EC2 page for the chosen region).
+
+The region parameter is not needed if it is already set in your AWS credentials (~/.aws/config file).
+Check `amp cluster create -h` for the full list of options.
 
 ```
 amp cluster create --provider aws --aws-region $REGION --aws-stackname $STACK_NAME --aws-parameter KeyName=$KEY_NAME
 ```
 
-The CLI will give back control once the cluster is fully deployed, which should take 10 min. It will display some information, including the ELB dns name for the manager nodes (which can be used to configure a CNAME with the domain served by this cluster).
+The CLI will give back control once the cluster is fully deployed, which should take less than 10 min. It will display some information, such as intermediary resources creation (VPC, autoscaling groups, etc), as well as outputs such as the ELB dns name for the manager nodes (which can be used to configure a CNAME with the domain served by this cluster).
 
 ## Customization
 
 The cluster has been created with the default configuration. You'll need to update it for your convenience.
 
-For 0.14, the customization should be done on one manager node of the cluster, so you should be able to ssh to it with the key you specified at cluster creation, with user `ubuntu`.
+For 0.17, the customization should be done on one manager node of the cluster, so you should be able to ssh to it with the key you specified at cluster creation, with user `ubuntu`.
 
 ### Certificate
 
