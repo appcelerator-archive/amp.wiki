@@ -1,4 +1,24 @@
-## Sprint 23
+## Sprint 24 - November 30, 2017
+
+* Released [v0.17.0](https://github.com/appcelerator/amp/releases/tag/v0.17.0)
+* Draft REST API documentation
+* Pagination in logs API
+* Object storage API / CLI command
+* Cluster status and cluster node list implemented in the API
+* Extended cluster status in the CLI output
+* gRPC gateway updated to 1.3.0
+* CLI accepts AWS credential as arguments (alternative method)
+* CLI error messages more user-friendly
+* CLI service inspect subcommand now accepts the --format option
+* Fixed the following issues:
+  * Alerts rules sample for Prometheus 2.0
+  * Prometheus link in alert manager
+  * CLI deletion of a rollbacked AWS stack
+  * Force cleanup of docker volumes at cluster destruction
+  * Automatic creation of the index pattern for Kibana
+  * Race condition between system prune and cluster creation
+
+## Sprint 23 - November 16, 2017
 
 * Released [v0.16.0](https://github.com/appcelerator/amp/releases/tag/v0.16.0)
 * Prototype deployment of APIRS on AMP is almost complete: deployment configuration needs further review by APIRS team (https://github.com/appcelerator/amp/tree/master/examples/stacks/apirs)
@@ -23,7 +43,7 @@
 * Provide cloud deployment storage solution (i.e. S3 on AWS)
  
 
-## Sprint 22
+## Sprint 22 - November 2, 2017
 
 * Switched to Prometheus for user services metrics acquisition. [#1730](https://github.com/appcelerator/amp/pull/1730), [#1729](https://github.com/appcelerator/amp/pull/1729). A new default Grafana dashboard has been added accordingly:
 ![](https://user-images.githubusercontent.com/11839374/31797447-1eacfa72-b4e3-11e7-9fd0-124a02378a55.png)
