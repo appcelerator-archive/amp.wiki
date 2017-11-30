@@ -17,6 +17,12 @@
   * Force cleanup of docker volumes at cluster destruction
   * Automatic creation of the index pattern for Kibana
   * Race condition between system prune and cluster creation
+* First TwistLock scan of the AMP images
+
+#### Ongoing/next sprint
+
+* Security:
+  *  Fortify/ThreadFix in progress (https://techweb.axway.com/jira/browse/AMP-55)
 
 ## Sprint 23 - November 16, 2017
 
