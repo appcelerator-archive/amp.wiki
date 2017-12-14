@@ -1,3 +1,17 @@
+## Sprint 25 - December 13, 2017
+
+* Released [v0.18.0](https://github.com/appcelerator/amp/releases/tag/v0.18.0)
+  * Protected Docker socket (TLS)
+  * Core images based on Alpine 3.7 (security)
+  * Documentation update
+  * Bug fixes
+
+#### Ongoing/next sprint
+
+* Security epic
+* ARS support
+* reach out ASS team for observability integration
+
 ## Sprint 24 - November 30, 2017
 
 * Released [v0.17.0](https://github.com/appcelerator/amp/releases/tag/v0.17.0)
