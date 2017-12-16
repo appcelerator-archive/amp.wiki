@@ -18,4 +18,4 @@ AMP roadmap items are filed on the [issue tracker](https://github.com/appcelerat
 | AMP 0.15         | 08/25/2017  | **[@ndegory](https://github.com/ndegory)** | Service monitoring discovery |
 | AMP 0.16         | 11/15/2017  | **[@ndegory](https://github.com/ndegory)** | Docker 17.09, network isolation |
 | AMP 0.17         | 11/29/2017  | **[@ndegory](https://github.com/ndegory)** | Object storage, cluster creation enhancements |
-| AMP 0.18         | 12/13/2017  | **[@ndegory](https://github.com/ndegory)** | TLS engine API |
+| AMP 0.18         | Dec 2017  |  | TLS engine API, --no-proxy global option |
