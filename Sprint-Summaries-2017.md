@@ -1,6 +1,6 @@
 ## Sprint 25 - December 13, 2017
 
-* Released [v0.18.0](https://github.com/appcelerator/amp/releases/tag/v0.18.0)
+* ~~Released [v0.18.0](https://github.com/appcelerator/amp/releases/tag/v0.18.0)~~ **CANCELED**
   * Protected Docker socket (TLS)
   * Core images based on Alpine 3.7 (security)
   * Documentation update
